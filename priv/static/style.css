@@ -43,7 +43,7 @@ a {
   color: var(--fill);
 
   &:is(:hover, :active) {
-    background-color: color-mix(in srgb, var(--accent), currentcolor 80%);
+    background-color: color-mix(in srgb, transparent, var(--accent) 80%);
   }
 }
 
