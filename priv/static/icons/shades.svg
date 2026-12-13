@@ -1,0 +1,36 @@
+<svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg">
+<g id="left">
+<path d="M9.28221 1.0414C6.93907 3.38454 4.44804 10.3494 10.6964 16.5977C16.9448 22.8461 29.5665 26.012 31.9096 23.6688C34.2528 21.3257 26.8443 18.6035 20.5959 12.3551C14.3475 6.10672 11.6254 -1.30175 9.28221 1.0414Z" fill="url(#pt)"/>
+<path d="M1 15.3866C0.142351 18.5874 1.46746 25.8646 10.0029 28.1517C18.5384 30.4388 31.052 26.8696 31.9096 23.6688C32.7673 20.468 24.9903 21.8148 16.4548 19.5277C7.91936 17.2406 1.85765 12.1858 1 15.3866Z" fill="url(#pm)"/>
+<path d="M1 31.951C1.85765 35.1518 6.64385 40.7915 15.1793 38.5045C23.7148 36.2174 32.7673 26.8696 31.9096 23.6688C31.052 20.468 24.9903 25.5229 16.4548 27.8099C7.91936 30.097 0.142351 28.7502 1 31.951Z" fill="url(#pb)"/>
+</g>
+<use href="#left" transform="matrix(-1 0 0 1 63.9096 0)"/>
+<path d="M50 25.6688C50 34.5054 40.8366 37.6688 32 37.6688C23.1634 37.6688 14 34.5054 14 25.6688C14 16.8323 23.1634 9.66882 32 9.66882C40.8366 9.66882 50 16.8323 50 25.6688Z" fill="url(#pc)"/>
+<g id="eye">
+<path d="M26 25.6688C26 27.878 24.2091 29.6688 22 29.6688C19.7909 29.6688 18 27.878 18 25.6688C18 23.4597 19.7909 20.6688 22 20.6688C24.2091 20.6688 26 23.4597 26 25.6688Z" fill="url(#pe)"/>
+<circle cx="23" cy="22.6688" r="1" fill="#F8F8FF"/>
+</g>
+<use href="#eye" transform="matrix(-1 0 0 1 64 0)"/>
+<defs>
+<linearGradient id="pt" x1="21.6373" y1="11.3137" x2="13.5249" y2="19.4262" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DDA0DD"/>
+<stop offset="1" stop-color="#7B68EE"/>
+</linearGradient>
+<linearGradient id="pm" x1="16.836" y1="18.1051" x2="13.8666" y2="29.187" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DDA0DD"/>
+<stop offset="1" stop-color="#7B68EE"/>
+</linearGradient>
+<linearGradient id="pb" x1="16.0736" y1="26.3873" x2="19.043" y2="37.4692" gradientUnits="userSpaceOnUse">
+<stop stop-color="#DDA0DD"/>
+<stop offset="1" stop-color="#7B68EE"/>
+</linearGradient>
+<linearGradient id="pc" x1="32" y1="9.66882" x2="32" y2="37.6688" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F8F8FF"/>
+<stop offset="1" stop-color="#E6E6FA"/>
+</linearGradient>
+<linearGradient id="pe" x1="22" y1="20.6688" x2="22" y2="29.6688" gradientUnits="userSpaceOnUse">
+<stop stop-color="#6A5ACD"/>
+<stop offset="1" stop-color="#483D8B"/>
+</linearGradient>
+</defs>
+</svg>
