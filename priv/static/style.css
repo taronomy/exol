@@ -78,6 +78,10 @@ pre {
 
 .float {
   animation: sink 2s ease-in-out infinite alternate;
+
+  @media (prefers-reduced-motion) {
+      animation: none;
+  }
 }
 
 @keyframes sink {
