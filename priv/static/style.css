@@ -24,14 +24,8 @@ html {
     }
 
     footer {
-      padding-block: 8rem;
+      padding-block: 4rem;
       text-align: center;
-
-      figure {
-        img {
-          max-height: 1lh;
-        }
-      }
     }
   }
 }
@@ -43,6 +37,7 @@ p {
 a {
   border-radius: 0.5cap;
   padding-inline: 0.25ch;
+  font-weight: bold;
   text-decoration: none;
   background-color: var(--accent);
   color: var(--fill);
