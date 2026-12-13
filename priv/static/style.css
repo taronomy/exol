@@ -6,10 +6,8 @@
 
 html {
   font-family: ui-rounded, system-ui;
-  font-synthesis: none;
   line-height: 1.4;
   text-wrap-style: pretty;
-  scroll-behavior: smooth;
   background-color: var(--fill);
   color: var(--text);
 
