@@ -80,6 +80,21 @@ pre {
   background-color: color-mix(in srgb, transparent, currentcolor 20%);
 }
 
+.split {
+  min-block-size: 100svh;
+
+  @media (width > 48rem) {
+	  display: grid;
+    column-gap: 1rem;
+    align-items: center;
+    grid-template-columns: 1fr 1fr;
+
+    .right {
+      order: 1;
+    }
+  }
+}
+
 .float {
   animation: sink 2s ease-in-out infinite alternate;
 
