@@ -15,12 +15,12 @@ html {
 
   body {
     margin: auto;
-    padding-inline: 1rem;
     max-inline-size: 64rem;
 
     main {
       display: grid;
-      column-gap: 20svh;
+      row-gap: 20svh;
+      padding-inline: 10vw;
       font-size: x-large;
       font-weight: 500;
     }
@@ -58,6 +58,10 @@ img {
   max-inline-size: 100%;
 }
 
+figure {
+  margin: auto;
+}
+
 :is(h1, h2) {
   margin-block: 1lh 1ex;
   text-wrap-style: balance;
@@ -89,11 +93,12 @@ pre {
   min-block-size: 100svh;
 }
 
-@media (width > 48rem) {
-  .split {
-	  display: grid;
-    column-gap: 1rem;
-    align-items: center;
+.split {
+ 	display: grid;
+  column-gap: 1rem;
+  align-items: center;
+
+  @media (width > 48rem) {
     grid-template-columns: 1fr 1fr;
 
     .right {
