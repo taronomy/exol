@@ -24,7 +24,7 @@ html {
     }
 
     footer {
-      padding-block: 4rem;
+      padding-block: 10svh;
       text-align: center;
     }
   }
@@ -56,15 +56,18 @@ img {
   max-inline-size: 100%;
 }
 
-h1 {
+:is(h1, h2) {
   margin-block: 1lh 1ex;
+  text-wrap-style: balance;
+}
+
+h1 {
   line-height: 1.1;
   font-size: xxx-large;
   letter-spacing: -0.02ch;
 }
 
 h2 {
-  margin-block: 1lh 1ex;
   line-height: 1.2;
   font-size: xx-large;
   letter-spacing: -0.01ch;
@@ -96,7 +99,7 @@ pre {
 }
 
 .float {
-  animation: sink 2s ease-in-out infinite alternate;
+  animation: sink 4s ease-in-out infinite alternate;
 
   @media (prefers-reduced-motion) {
       animation: none;
