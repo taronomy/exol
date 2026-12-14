@@ -104,7 +104,7 @@ pre {
   align-items: center;
   align-content: center;
 
-  @media (width >= 64rem) {
+  @media (width > 48rem) {
     grid-template-columns: 1fr 1fr;
 
     .right {
