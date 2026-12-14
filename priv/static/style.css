@@ -53,6 +53,7 @@ em {
 }
 
 b {
+  display: block;
   font-size: small;
   text-transform: uppercase;
   color: var(--accent);
