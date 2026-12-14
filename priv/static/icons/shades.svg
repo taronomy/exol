@@ -29,8 +29,8 @@
 <stop offset="1" stop-color="#E6E6FA"/>
 </linearGradient>
 <linearGradient id="pe" x1="22" y1="20.6688" x2="22" y2="29.6688" gradientUnits="userSpaceOnUse">
-<stop stop-color="#6A5ACD"/>
-<stop offset="1" stop-color="#483D8B"/>
+<stop stop-color="#483D8B"/>
+<stop offset="1" stop-color="#6A5ACD"/>
 </linearGradient>
 </defs>
 </svg>
