@@ -1,8 +1,9 @@
 defmodule ExolTest do
   use ExUnit.Case
-  doctest Exol
 
-  test "greets the world" do
-    assert Exol.hello() == :world
+  test "lives" do
+    assert :ok = Exol.spawn()
+
+    on_exit(&Exol.release/0)
   end
 end
