@@ -77,21 +77,24 @@ h2 {
   letter-spacing: -0.01ch;
 }
 
-small {
-    font-size: small;
-    font-weight: bold;
-    text-transform: uppercase;
-    color: var(--accent);
+:is(code, pre) {
+  font: medium bold ui-monospace, monospace;
+  border-radius: 1cap;
+  color: var(--accent);
+  background-color: color-mix(in srgb, transparent, currentcolor 20%);
+}
+
+code {
+  padding-inline: 0.25ch;
 }
 
 pre {
-  border-radius: 1cap;
   padding: 1ex 1em;
-  font-family: ui-monospace, monospace;
-  font-size-adjust: 0.5;
   text-wrap-mode: wrap;
-  color: var(--accent);
-  background-color: color-mix(in srgb, transparent, currentcolor 20%);
+}
+
+small {
+  font-size: small;
 }
 
 .full {
