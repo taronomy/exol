@@ -1,6 +1,5 @@
 <svg viewBox="0 0 64 40" xmlns="http://www.w3.org/2000/svg">
-<style>g{fill:#7B68EE;@media(prefers-color-scheme:dark){fill:#DDA0DD;}}</style>
-<!-- <style>g{color-scheme:light dark;fill:light-dark(#7B68,#DDA0DD)}</style> -->
+<style>g{color-scheme:light dark;fill:light-dark(#7B68EE,#DDA0DD)}</style>
 <g>
 <path d="M62.9096 31.951C62.052 35.1518 57.2658 40.7915 48.7303 38.5045C40.1949 36.2174 31.1423 26.8696 32 23.6688C32.8577 20.468 38.9194 25.5228 47.4548 27.8099C55.9903 30.097 63.7673 28.7502 62.9096 31.951Z"/>
 <path d="M62.9096 15.3866C63.7673 18.5874 62.4422 25.8646 53.9067 28.1517C45.3712 30.4388 32.8577 26.8696 32 23.6688C31.1423 20.468 38.9194 21.8148 47.4548 19.5277C55.9903 17.2406 62.052 12.1858 62.9096 15.3866Z"/>
