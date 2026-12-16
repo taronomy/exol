@@ -61,11 +61,6 @@ b {
 
 img {
   max-inline-size: 100%;
-
-  &[src$=".svg"] {
-    max-block-size: 1cap;
-    max-inline-size: fit-content;
-  }
 }
 
 figure {
