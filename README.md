@@ -8,19 +8,19 @@
 
 Are you an ex-olotl too? [Learn](https://elixir.hexdocs.pm/introduction.html) Elixir and join the [maelstrom](https://elixirforum.com).
 
-## Neoteny: *"Cute? I'm all grown up, tho"*
+## [Neoteny](https://en.wikipedia.org/wiki/Axolotl#Neoteny): *"Cute? I'm all grown up, tho"*
 
 ![Exol is curiously looking at you](priv/static/images/neoteny.webp)
 
 Elixir brings fresh and expressive syntax to the Erlang VM, which has been keeping systems up for few decades.
 
-## Recovery: *"Don't worry. My legs come back"*
+## [Recovery](https://en.wikipedia.org/wiki/Axolotl#Regeneration): *"Don't worry. My legs come back"*
 
 ![Exol is curled up while injuries heal](priv/static/images/recovery.webp)
 
 BEAM processes are light and robust. When they go down, the supervision tree boots up new ones in their place.
 
-## Debugging: *"Bugs? I eat bugs for breakfast"*
+## [Debugging](https://en.wikipedia.org/wiki/Axolotl#Biology): *"Bugs? I eat bugs for breakfast"*
 
 ![Exol is eating a glowing red pixel](priv/static/images/debugging.webp)
 
